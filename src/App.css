@@ -1,0 +1,32 @@
+.App {
+  width: 100%;
+  overflow-x: hidden;
+  padding-bottom: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+*:focus-visible {
+  outline: 3px solid #25D366;
+  outline-offset: 2px;
+}
+::selection {
+  background-color: #25D366;
+  color: white;
+}
+::-moz-selection {
+  background-color: #25D366;
+  color: white;
+}
+section {
+  padding: 80px 20px 40px;
+}
+@media (max-width: 768px) {
+  section {
+    padding: 60px 15px 30px;
+  }
+}
